@@ -3,15 +3,23 @@ import "./globals.css";
 import MainHeader from "./layouts/main-header";
 
 const cormorantGaramond = Cormorant_Garamond({
-  weight: "500",
+  weight: ["500", "600"],
+  variable: "--font-cormorant",
 });
-const lato = Cormorant_Garamond({
+const lato = Lato({
+  weight: ["400", "700"],
+  subsets: ["latin"],
   variable: "--font-lato",
 });
 
 export const metadata = {
   title: "Hair Studio",
   description: "Kestrel Hair Studio - Ochre Sunlit",
+};
+
+export const viewport = {
+  width: "device-width",
+  initialScale: 1,
 };
 
 export default function RootLayout({ children }) {
@@ -22,6 +30,7 @@ export default function RootLayout({ children }) {
     >
       <body className="min-h-full mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <MainHeader />
+
         {children}
       </body>
     </html>

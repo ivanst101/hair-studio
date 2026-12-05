@@ -10,7 +10,9 @@ export default function MainHeader() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <header className="flex flex-wrap justify-between items-center gap-6 mt-4 mb-4">
+    <header
+      className={`flex ${isOpen ? "flex-wrap" : "flex-nowrap"} justify-between items-center gap-6 mt-4 mb-4`}
+    >
       <div className="order-1 justify-start">
         <Image
           src="/logo.svg"
