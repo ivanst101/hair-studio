@@ -1,10 +1,17 @@
+"use client";
 import Image from "next/image";
 import Link from "next/link";
 import Button from "../components/button";
+import { useState } from "react";
+import { Menu } from "lucide-react";
+import { X } from "lucide-react";
+
 export default function MainHeader() {
+  const [isOpen, setIsOpen] = useState(false);
+
   return (
-    <header className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 items-center gap-6 mt-4 mb-4">
-      <div className="flex justify-center md:col-start-1 md:row-start-1 lg:justify-start">
+    <header className="flex flex-wrap justify-between items-center gap-6 mt-4 mb-4">
+      <div className="order-1 justify-start">
         <Image
           src="/logo.svg"
           width={200}
@@ -14,14 +21,27 @@ export default function MainHeader() {
         />
       </div>
 
-      <nav className="flex flex-row flex-wrap items-center justify-center gap-3 md:col-start-2 md:row-start-1 lg:col-start-2 lg:gap-5">
+      <nav className="hidden md:flex md:order-2 md:gap-4">
         <Link href="#">Portfolio</Link>
         <Link href="#">Services</Link>
         <Link href="#">Craft</Link>
         <Link href="#">Studio</Link>
       </nav>
 
-      <div className="flex items-center justify-center md:col-span-2 md:justify-center lg:col-span-1 lg:justify-end gap-5">
+      <button className="order-3 md:hidden" onClick={() => setIsOpen(!isOpen)}>
+        {isOpen ? <X /> : <Menu />}
+      </button>
+
+      {isOpen && (
+        <nav className="order-4 flex w-full flex-col gap-4 items-center md:hidden">
+          <Link href="#">Portfolio</Link>
+          <Link href="#">Services</Link>
+          <Link href="#">Craft</Link>
+          <Link href="#">Studio</Link>
+        </nav>
+      )}
+
+      <div className="order-2 ml-auto flex gap-3 md:order-3 md:ml-0">
         <button className="hidden lg:block">
           Open Today - 9:00 AM - 7:00 PM
         </button>
