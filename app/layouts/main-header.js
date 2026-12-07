@@ -11,19 +11,19 @@ export default function MainHeader() {
 
   return (
     <header
-      className={`flex ${isOpen ? "flex-wrap" : "flex-nowrap"} justify-between items-center gap-6 mt-4 mb-4`}
+      className={`flex ${isOpen ? "flex-wrap" : "flex-nowrap"} grow justify-between items-center gap-3 md:gap-5 mt-4 mb-4`}
     >
-      <div className="order-1 justify-start">
+      <div className="order-1 justify-start md:flex-1">
         <Image
           src="/logo.svg"
-          width={200}
-          height={200}
+          width={100}
+          height={100}
           className="md:block"
           alt="Kestrel Hair Studio logo"
         />
       </div>
 
-      <nav className="hidden md:flex md:order-2 md:gap-4">
+      <nav className="hidden md:flex md:flex-1 md:order-2 md:gap-4">
         <Link href="#">Portfolio</Link>
         <Link href="#">Services</Link>
         <Link href="#">Craft</Link>
@@ -31,7 +31,15 @@ export default function MainHeader() {
       </nav>
 
       <button className="order-3 md:hidden" onClick={() => setIsOpen(!isOpen)}>
-        {isOpen ? <X /> : <Menu />}
+        {isOpen ? (
+          <div className="bg-white p-1 rounded-2xl border border-card-border">
+            <X />
+          </div>
+        ) : (
+          <div className="bg-white p-1 rounded-2xl border border-card-border">
+            <Menu />
+          </div>
+        )}
       </button>
 
       {isOpen && (
@@ -43,12 +51,12 @@ export default function MainHeader() {
         </nav>
       )}
 
-      <div className="order-2 ml-auto flex gap-3 md:order-3 md:ml-0">
+      <div className="order-2 ml-auto flex gap-3 md:flex-1 md:order-3 md:ml-0">
         <button className="hidden lg:block">
           Open Today - 9:00 AM - 7:00 PM
         </button>
         <Link href="#">
-          <Button text="Book a Chair" />
+          <Button variant="primary" text="Book a Chair" border={false} />
         </Link>
       </div>
     </header>

@@ -4,6 +4,7 @@ import MainHeader from "./layouts/main-header";
 
 const cormorantGaramond = Cormorant_Garamond({
   weight: ["500", "600"],
+  subsets: ["latin"],
   variable: "--font-cormorant",
 });
 const lato = Lato({
@@ -26,11 +27,10 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
-      className={`${cormorantGaramond.className} ${lato.variable} h-full antialiased`}
+      className={`${cormorantGaramond.variable} ${lato.variable} h-full antialiased`}
     >
       <body className="min-h-full mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <MainHeader />
-
         {children}
       </body>
     </html>

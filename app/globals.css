@@ -1,39 +1,45 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: var(--font-lato);
   --font-heading: var(--font-cormorant);
+  --font-body: var(--font-lato);
+
   --color-background: #fff8f6;
+  --color-heading: #231a15;
   --color-primary: #712c00;
   --color-secondary: #4e45d5;
   --color-tertiary: #00446d;
   --color-text-color: #55433a;
   --color-white-regular: #ffffff;
+  --color-card-border: #dcc1b6;
 }
 
 @layer base {
+  body {
+    @apply font-body text-sm leading-6;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-heading);
+    color: var(--color-heading);
+  }
   h1 {
-    @apply text-4xl font-medium leading-tight md:text-5xl lg:text-6xl;
+    @apply text-3xl font-medium leading-9 tracking-wide md:text-4xl lg:text-5xl;
   }
   h2 {
-    @apply text-2xl font-semibold leading-tight md:text-3xl lg:text-4xl;
+    @apply text-2xl font-semibold leading-4.5 tracking-tighter md:text-3xl lg:text-4xl;
   }
   h3 {
     @apply text-xl font-semibold md:text-2xl;
   }
-  body {
-    @apply text-sm;
+  h4 {
+    @apply text-base font-semibold md:text-xl;
   }
 }
 
-h1,
-h2,
-h3 {
-  font-family: var(--font-heading);
-}
-
 body {
-  background: var(--color-background);
   color: var(--color-text-color);
   max-width: 1200px;
   margin: auto;

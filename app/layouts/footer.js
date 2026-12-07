@@ -1,0 +1,20 @@
+export default function Footer() {
+  return (
+    <footer className="grid mt-2 items-center gap-1 lg:grid-cols-3">
+      <div className="md:col-1">
+        <h4>Kastrel Hair Studio</h4>
+        <p>418 Mercer St, Suite 2B · Portland, OR</p>
+      </div>
+      <div className="md:col-2">
+        <p className="hidden md:block uppercase">Studio hours</p>
+        <p>Tue – Sat · 9:00 AM – 7:00 PM</p>
+      </div>
+      <div className="md:col-3">
+        <p className="hidden md:block">Desk</p>
+        <a className="text-primary" href="tel:5035550194">
+          (503) 555-0194
+        </a>
+      </div>
+    </footer>
+  );
+}
