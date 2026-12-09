@@ -1,6 +1,6 @@
 export default function Footer() {
   return (
-    <footer className="grid mt-2 items-center gap-1 lg:grid-cols-3">
+    <footer className="grid mt-4 py-4 items-center gap-1 border-t-2 border-card-border lg:grid-cols-3">
       <div className="md:col-1">
         <h4>Kastrel Hair Studio</h4>
         <p>418 Mercer St, Suite 2B · Portland, OR</p>

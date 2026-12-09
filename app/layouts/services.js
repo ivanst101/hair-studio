@@ -46,7 +46,7 @@ export default function Services() {
       <p className="mt-2">
         Includes strand consultation, scalp massage, and custom finish.
       </p>
-      <div className="flex gap-2 mt-4 mb-6">
+      <div className="flex gap-2 mt-4">
         <Button text="All" variant="secondary" textColor="white-regular" />
         <Button variant="white" text="Cuts" border={true} />
         <Button variant="white" text="Color" border={true} />

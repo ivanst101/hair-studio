@@ -1,10 +1,11 @@
 import Button from "../components/button";
+import AnimatedHeaeding from "../components/animatedHeading";
 
 export default function Hero() {
   return (
     <div className="mt-8">
-      <h1>Cut to your natural fall, formulated to last.</h1>
-      <p className="mt-1.5 md:mt-4 font-body">
+      <AnimatedHeaeding text="Cut to your natural fall, formulated to last" />
+      <p className="md:mt-4 font-body">
         We believe that beautiful hair starts with understanding your individual
         style.
       </p>

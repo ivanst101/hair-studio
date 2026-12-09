@@ -1,6 +1,7 @@
 import { Cormorant_Garamond, Lato } from "next/font/google";
 import "./globals.css";
 import MainHeader from "./layouts/main-header";
+import Footer from "./layouts/footer";
 
 const cormorantGaramond = Cormorant_Garamond({
   weight: ["500", "600"],
@@ -32,6 +33,7 @@ export default function RootLayout({ children }) {
       <body className="min-h-full mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <MainHeader />
         {children}
+        <Footer />
       </body>
     </html>
   );

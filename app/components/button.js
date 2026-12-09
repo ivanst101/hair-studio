@@ -1,3 +1,6 @@
+"use client";
+import { motion } from "motion/react";
+
 const buttonStyles = {
   primary: {
     background: "bg-primary",
@@ -21,10 +24,11 @@ export default function Button({ text, variant = "primary", border = false }) {
   const styles = buttonStyles[variant] ?? buttonStyles.primary;
 
   return (
-    <button
+    <motion.button
+      whileHover={{ scale: 1.1 }}
       type="button"
       className={`
-        inline-flex items-center justify-center
+        inline-flex items-center justify-center cursor-pointer
         ${styles.background}
         ${styles.text}
         font-semibold px-4.5 py-2.5
@@ -34,6 +38,6 @@ export default function Button({ text, variant = "primary", border = false }) {
       `}
     >
       {text}
-    </button>
+    </motion.button>
   );
 }
