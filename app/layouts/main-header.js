@@ -24,13 +24,21 @@ export default function MainHeader() {
       </div>
 
       <nav className="hidden md:flex md:flex-1 md:order-2 md:gap-4">
-        <Link href="#">Portfolio</Link>
-        <Link href="#">Services</Link>
-        <Link href="#">Craft</Link>
-        <Link href="#">Studio</Link>
+        <Link href="#portfolio">Portfolio</Link>
+        <Link href="#services">Services</Link>
+        <Link href="#work">Craft</Link>
+        <Link href="#waves">Studio</Link>
+        <Link href="#contact">Contact</Link>
       </nav>
 
-      <button className="order-3 md:hidden" onClick={() => setIsOpen(!isOpen)}>
+      <button
+        type="button"
+        aria-label={isOpen ? "Close menu" : "Open menu"}
+        aria-expanded={isOpen}
+        aria-controls="mobile-navigation"
+        className="order-3 md:hidden"
+        onClick={() => setIsOpen((prev) => !prev)}
+      >
         {isOpen ? (
           <div className="bg-white p-1 rounded-2xl border border-card-border">
             <X />
@@ -44,10 +52,11 @@ export default function MainHeader() {
 
       {isOpen && (
         <nav className="order-4 flex w-full flex-col gap-4 items-center md:hidden">
-          <Link href="#">Portfolio</Link>
-          <Link href="#">Services</Link>
-          <Link href="#">Craft</Link>
-          <Link href="#">Studio</Link>
+          <Link href="#portfolio">Portfolio</Link>
+          <Link href="#services">Services</Link>
+          <Link href="#work">Craft</Link>
+          <Link href="#waves">Studio</Link>
+          <Link href="#contact">Contact</Link>
         </nav>
       )}
 

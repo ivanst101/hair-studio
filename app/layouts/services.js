@@ -41,8 +41,8 @@ const services = [
 
 export default function Services() {
   return (
-    <div className="mt-8 mb-8">
-      <h2>Service leadger</h2>
+    <section id="services" className="mt-8 mb-8">
+      <h2>Service ledger</h2>
       <p className="mt-2">
         Includes strand consultation, scalp massage, and custom finish.
       </p>
@@ -61,6 +61,6 @@ export default function Services() {
           time={service.time}
         />
       ))}
-    </div>
+    </section>
   );
 }

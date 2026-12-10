@@ -15,8 +15,12 @@ const lato = Lato({
 });
 
 export const metadata = {
-  title: "Hair Studio",
-  description: "Kestrel Hair Studio - Ochre Sunlit",
+  title: {
+    default: "Kestrel Hair Studio | Haircuts & Styling",
+    template: "%s | Kestrel Hair Studio",
+  },
+  description:
+    "Discover precision haircuts, dimensional color, and personalized styling at Kestrel Hair Studio.",
 };
 
 export const viewport = {

@@ -5,7 +5,9 @@ import Card from "../components/card";
 export default function Work() {
   return (
     <>
-      <h2 className="mt-8">Signature work & technique</h2>
+      <h2 id="work" className="mt-8">
+        Signature work & technique
+      </h2>
       <p className="mt-2">
         Every silhouette and color formula is built to grow out cleanly between
         visits, without daily heat styling.

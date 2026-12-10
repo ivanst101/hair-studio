@@ -1,36 +1,79 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Hair Studio
+
+A modern, responsive hair salon website built with Next.js. This project is part of my journey with Next.js and improving my frontend development skills.
+
+## Tech Stack
+
+- **Next.js 16** – React framework with App Router
+- **React 19** – UI development
+- **Tailwind CSS 4** – Styling and responsive layouts
+- **Motion** – Animations and transitions
+- **Lucide React** – Icons
+- **pnpm** – Package management
+
+## Features
+
+- Responsive navigation with a mobile menu
+- Hero section with animated typography
+- Service cards and pricing information
+- Portfolio and hairstyle showcase
+- Scroll-triggered animations
+- Responsive image layouts
+- Reusable UI components
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js (compatible with Next.js 16)
+- pnpm
+
+### Installation
+
+Clone the repository:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/ivanst101/hair-studio.git
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Navigate to the project directory:
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+```bash
+cd hair-studio
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Install dependencies:
 
-## Learn More
+```bash
+pnpm install
+```
 
-To learn more about Next.js, take a look at the following resources:
+Start the development server:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+pnpm dev
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## Deploy on Vercel
+## Available Scripts
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+| Command      | Description              |
+| ------------ | ------------------------ |
+| `pnpm dev`   | Start development server |
+| `pnpm build` | Create production build  |
+| `pnpm start` | Start production server  |
+| `pnpm lint`  | Run ESLint               |
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Project Structure
+
+```text
+app/
+├── components/    # Reusable UI components
+├── layouts/       # Page sections and layouts
+├── globals.css    # Global styles and theme
+├── layout.js      # Root layout
+└── page.js        # Homepage
+
+public/            # Static assets and images
+```

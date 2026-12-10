@@ -6,12 +6,12 @@ import Work from "./layouts/work";
 
 export default function Home() {
   return (
-    <>
+    <main>
       <Hero />
       <Cards />
       <Services />
       <Work />
       <Banner />
-    </>
+    </main>
   );
 }

@@ -28,7 +28,8 @@ const cardVariants = {
 
 export default function Cards() {
   return (
-    <motion.div
+    <motion.section
+      id="portfolio"
       className="flex flex-col mt-6 md:flex-row md:gap-4"
       variants={containerVariants}
       initial="hidden"
@@ -59,6 +60,6 @@ export default function Cards() {
           subText="Curl-by-curl carving and hydration reset."
         />
       </motion.div>
-    </motion.div>
+    </motion.section>
   );
 }
